@@ -7,7 +7,7 @@
 
   ],
   "isOnMain": false,
-  "isEvent": true,
+  "isEvent": false,
   "venue": false,
   "ticketLink": false,
   "buttons": [
