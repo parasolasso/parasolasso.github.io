@@ -19,7 +19,7 @@ async function renderHotBlock() {
         <img src="https://api.iconify.design/mdi/play.svg?color=%23f5f5f5" alt="">
         ${data.hotTitle}
       </button>
-      <p class="player-notice">Charge le lecteur SoundCloud (cookies tiers)</p>
+      <p class="player-notice">Charge le lecteur Deezer (cookies tiers)</p>
     </div>` : ''}
   `;
 
@@ -28,7 +28,7 @@ async function renderHotBlock() {
     placeholder.addEventListener('click', () => {
       const wrapper = placeholder.parentElement;
       wrapper.innerHTML = `
-        <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2420444394&color=%235a5a5a&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/toutlemondedeteste" title="TOUT LE MONDE DÉTESTE." target="_blank" style="color: #cccccc; text-decoration: none;">TOUT LE MONDE DÉTESTE.</a> · <a href="https://soundcloud.com/toutlemondedeteste/mediterranee" title="Méditerranée" target="_blank" style="color: #cccccc; text-decoration: none;">Méditerranée</a></div>
+        <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/4430247161" width="100%" height="300" frameborder="0" allowtransparency="true" allow="encrypted-media; clipboard-write"></iframe>
       `;
       if (window.goatcounter) window.goatcounter.bind_events();
     });

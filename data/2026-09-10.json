@@ -1,6 +1,6 @@
 {
   "date": "2026-09-10",
-  "title": "Nouveau Single Disponible!",
+  "title": "Ce Matin, single de la rentrée!",
   "summary": "Le titre Ce Matin, premier single de TLMD. à écouter partout!",
   "text": [
     "Enregistré en début d'année, le titre Ce Matin sort enfin sur toutes les plateformes de streaming.",
@@ -9,7 +9,7 @@
     "Mixage : Léonard Mule - Mastering : Phase Mastering"
 
   ],
-  "isOnMain": true,
+  "isOnMain": false,
   "isEvent": true,
   "venue": false,
   "ticketLink": false,

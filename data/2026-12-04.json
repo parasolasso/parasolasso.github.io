@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "title": "Monochrome, nouveau single!",
+  "summary": "Une ballade bleue, à écouter partout.",
+  "text": [
+    "Dernier titre de 2026, 'Monochrome' vous emporte au son du vent, sous l'azur, sous les pins.",
+    " ",
+    "Enregistré au studio Le Batiskaf - Nantes",
+    "Mixage : Léonard Mule - Mastering : Phase Mastering"
+
+  ],
+  "isOnMain": true,
+  "isEvent": true,
+  "venue": false,
+  "ticketLink": false,
+  "buttons": [
+    { "label": "Écouter sur Spotify", "link": "https://open.spotify.com/intl-fr/track/7k21EkIrxOWzn1Bma3Zmgj?si=d3fed966ddc849ae", "logo":"https://cdn.simpleicons.org/spotify/1DB954" },
+    { "label": "Écouter sur Deezer", "link": "https://link.deezer.com/s/358Ov82yD9dxwD3pciKmf", "logo": "https://cdn.simpleicons.org/deezer/A238FF" },
+    { "label": "Écouter sur Apple Music", "link": "https://music.apple.com/us/album/monochrome-single/6837639715", "logo": "https://cdn.simpleicons.org/applemusic/FA243C" },
+    { "label": "Écouter sur Youtube", "link": "https://youtube.com/playlist?list=OLAK5uy_kWN8vFPNq4GxcZSsiul1gdhjn3_lZGIe0&si=I6qMxT_bpMBS5PFp", "logo": "https://cdn.simpleicons.org/youtube/FF0000" },
+    { "label": "Écouter sur SoundCloud", "link": "https://soundcloud.com/toutlemondedeteste/monochrome?si=9354f35d6d734ac288322d9a46e60d5b&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing", "logo": "https://cdn.simpleicons.org/soundcloud/FF5500" }
+  ]
+}

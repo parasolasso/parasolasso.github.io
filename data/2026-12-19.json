@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "title": "Live au Disquaires",
+  "summary": "TLMD. remonte sur scène pour conclure cette année avec le groupe Rosny 3  ",
+  "text": [
+    "Chauffé à blanc par tous ses projets en préparation, TLMD reviens sur la scène des Disquaires pour enflammer les bacs. Accrochez-vous, un vent rock se lève.",
+    "Proche de TLMD depuis des années, Rosny 3 fait sa première scène parisienne pour notre plus grand plaisir. Un set rock, à découvrir de toute urgence.",
+    "Les Disquaires • 6 Rue des Taillandiers • 75011 Paris",
+    "Billeterie en ligne et sur place • 8€ "
+  ],
+  "image": "images/disquaires2.webp",
+  "isOnMain": true,
+  "isEvent": true,
+  "venue": "La Mécanique Ondulatoire - Paris.",
+  "ticketLink": false,
+  "buttons": [
+    { "label": "Écouter TLMD. sur SoundCloud", "link": "https://soundcloud.com/toutlemondedeteste", "logo": "https://cdn.simpleicons.org/soundcloud/FF5500" },
+    { "label": "Voir la loc", "link": "https://maps.app.goo.gl/G54GLDN5xNNX2T1G9", "logo": "https://cdn.simpleicons.org/googlemaps/4285F4" }
+]}

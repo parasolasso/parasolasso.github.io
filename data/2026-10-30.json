@@ -1,7 +1,7 @@
 {
   "date": "2026-10-30",
-  "title": "Nouveau Single Disponible!",
-  "summary": "Le titre Méditerranée. à écouter partout!",
+  "title": "Méditerranée, out now!",
+  "summary": "Un nouveau single d'automne à écouter partout!",
   "text": [
     "Enregistré en début d'année, le titre Méditerranée sort enfin sur toutes les plateformes de streaming.",
     " ",
@@ -9,7 +9,7 @@
     "Mixage : Léonard Mule - Mastering : Phase Mastering"
 
   ],
-  "isOnMain": true,
+  "isOnMain": false,
   "isEvent": true,
   "venue": false,
   "ticketLink": false,
